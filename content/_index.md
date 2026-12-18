@@ -2,9 +2,9 @@
 title: "Home"
 status_notice:
   show: true
-  flag: "TPC 2026"
-  title: "The Pipeline Conference has moved online — and it is free"
-  body: 'Our in-person conference in Vancouver on 17 September 2026 was cancelled. The programme is running online instead: two free half-days on Tuesday 20 and Tuesday 27 October, followed by the tenth Pipeline Awards in December. <a href="https://thepipelineconference.com/2026-event-schedule/">See the 2026 programme</a>.'
+  flag: "What's next"
+  title: "TPC 2026 is a wrap. Next stop: GDC Festival of Gaming 2027"
+  body: 'Thank you to everyone who joined The Pipeline Conference online this year. All three October sessions are <a href="https://www.youtube.com/@ThePipelineConference">free to watch on YouTube</a>, and the <a href="/posts/2026-12-18-pipeline-awards-2026/">tenth Pipeline Awards</a> closed out the year on 15 December. Next, the DPPA heads to GDC Festival of Gaming in San Francisco, 1–4 March 2027, as a GDC Community Partner. <a href="https://thepipelineconference.com/#gdc">See what we are planning</a>.'
 ---
 
 ## About Us

@@ -4,7 +4,7 @@ status_notice:
   show: true
   flag: "What's next"
   title: "TPC 2026 is a wrap. Next stop: GDC Festival of Gaming 2027"
-  body: 'Thank you to everyone who joined The Pipeline Conference online this year. All three October sessions are <a href="https://www.youtube.com/@ThePipelineConference">free to watch on YouTube</a>, and the <a href="/posts/2026-12-18-pipeline-awards-2026/">tenth Pipeline Awards</a> closed out the year on 15 December. Next, the DPPA heads to GDC Festival of Gaming in San Francisco, 1–4 March 2027, as a GDC Community Partner. <a href="https://thepipelineconference.com/#gdc">See what we are planning</a>.'
+  body: 'Thank you to everyone who joined The Pipeline Conference online this year. All three October sessions are <a href="https://www.youtube.com/@ThePipelineConference">free to watch on YouTube</a>, and so is the <a href="https://youtu.be/e7R1GRbenIg">tenth Pipeline Awards</a> show that closed out the year on 15 December: <a href="/posts/2026-12-18-pipeline-awards-2026/">meet the winners</a>. Next, the DPPA heads to GDC Festival of Gaming in San Francisco, 1–4 March 2027, as a GDC Community Partner. <a href="https://thepipelineconference.com/#gdc">See what we are planning</a>.'
 # GDC Festival of Gaming 2027 Community Partner block (layouts/partials/gdc-feature.html).
 # The agreement needs the GDC logo and dates on the site through 4 March 2027 and a month of the
 # official web ad; the block hides itself after end_date. Posts about GDC passes use {{< gdc-band >}}.

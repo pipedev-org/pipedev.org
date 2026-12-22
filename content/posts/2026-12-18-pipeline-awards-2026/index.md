@@ -55,4 +55,8 @@ David Vega announced the winners of the GDC Festival of Gaming 2027 Festival Pas
 
 Thank you to our awards committee: James Spadafora (Sony Pictures Imageworks), who chaired it and brought the show together, Andrew Paxson (ILM), Carol Payne (Wizard), Chad Dombrova (Eyeline), Dan Ziegler (Sony Pictures Imageworks), Jesse Lehrman (CoreWeave), Megan Moore (Disney), Ryan Bottriell (NVIDIA) and Sam Richards (ASWF contributor). Thank you to Rachel Rose for hosting, and to everyone who put a project or a person forward and voted.
 
-The recording of the show is coming soon to [The Pipeline Conference YouTube channel](https://www.youtube.com/@ThePipelineConference). [Subscribe to our newsletter](https://newsletter.pipedev.org/forms/nfrm_BzLMaLXv) to hear when it is up.
+## Watch the show
+
+{{< youtube e7R1GRbenIg >}}
+
+The full show is free to watch on [YouTube](https://youtu.be/e7R1GRbenIg), including both acceptances and the live Q&A with our finalists. [Subscribe to our newsletter](https://newsletter.pipedev.org/forms/nfrm_BzLMaLXv) to hear what comes next.

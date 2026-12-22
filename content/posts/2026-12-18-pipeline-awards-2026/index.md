@@ -24,7 +24,7 @@ In his acceptance, JF traced three decades in the industry: from Flame and Infer
 
 ![Key art for the animated feature Twisted](twisted-key-art.webp)
 
-**Dwarf Animation Studio:** Benoit Lecocq, Maxime Robinot, Cedric Paille, Vincent Callède, Joachim Guerin and François Tarlier.
+**Dwarf Animation Studio:** Benoit Lecocq, Maxime Robinot, Cedric Paille, Vincent Callède, Joachim Guerin, Damien Vie and François Tarlier.
 
 Offline, path-traced rendering took a large farm and 35 to 60 minutes a frame, which kept lighting, compositing and look development cut off from early production. Dwarf moved previs, layout, lighting, compositing and rendering into Unreal Engine. Artists see about 95% of the final image live, at about 20 frames per second under full lighting, and final 2K frames average under three seconds. Twisted, an 80-minute feature directed by Lino DiSalvo, was delivered on a 16-month schedule, with the farm going from more than 200 offline nodes to fewer than 10 GPU nodes.
 

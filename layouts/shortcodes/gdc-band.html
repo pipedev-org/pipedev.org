@@ -1,0 +1,12 @@
+{{/* The official GDC Festival of Gaming logo and dates for GDC pass-related posts, which the
+     Community Partner agreement asks to carry GDC branding. Usage: {{< gdc-band >}} */}}
+{{ $g := (site.GetPage "/").Params.gdc_feature }}
+{{ with $g }}
+<div class="gdc-band">
+    <img class="gdc-lockup-full" src="{{ .lockup | relURL }}" alt="GDC Festival of Gaming, {{ .dates }}, {{ .location }}" width="398" height="56" />
+    <span class="gdc-lockup-compact">
+        <img src="{{ .logo | relURL }}" alt="GDC Festival of Gaming" width="196" height="52" />
+        <span class="gdc-lockup-date">{{ .dates }}<br />{{ .location }}</span>
+    </span>
+</div>
+{{ end }}

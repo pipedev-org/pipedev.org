@@ -47,6 +47,8 @@ Each finalist has a video overview and links on [The Pipeline Conference website
 
 ## Also announced: GDC pass winners
 
+{{< gdc-band >}}
+
 David Vega announced the winners of the GDC Festival of Gaming 2027 Festival Passes we were able to offer as a GDC Community Partner: Alyssa Barrientos, Arnaud Grosjean, Ryan O'Grady, Jerell John, Michael Greig, Sean Simon and Mat Burri. Congratulations, and see you in San Francisco, 1–4 March 2027.
 
 ## Thank you

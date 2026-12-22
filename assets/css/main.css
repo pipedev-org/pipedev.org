@@ -149,6 +149,52 @@ blockquote > p { border-left: 3px solid var(--color-cyan); color: var(--color-mu
 .status-notice-text { color: var(--color-body); margin: 0; font-size: .96rem; line-height: 1.65; }
 .status-notice-text a { color: var(--color-amber); text-decoration: underline; text-underline-offset: 3px; }
 
+/* ---- GDC Festival of Gaming 2027 Community Partner ----
+   Only GDC's approved pairings (white and Skyline on Midnight), the official white logo at
+   least 50px tall with its clearspace, and the official web ads shown as supplied. */
+@font-face{font-family:'Figtree';font-style:normal;font-weight:500;font-display:swap;src:url('/fonts/figtree-500.woff2') format('woff2')}
+.gdc, .gdc-band { --gdc-midnight: #000041; --gdc-skyline: #7c9ffe; }
+.gdc { max-width: 760px; margin: 28px auto 4px; padding: 0 24px; }
+.gdc-panel { background: var(--gdc-midnight); color: #fff; border-radius: 12px; padding: 22px 34px 30px; }
+/* Clearspace: 0.28 x the logo's height on every side (18px at 64px). */
+.gdc-lockup { display: inline-block; padding: 18px 18px 18px 0; }
+.gdc-lockup img, .gdc-band img { display: block; width: auto; max-width: none; }
+.gdc-lockup .gdc-lockup-full { height: 64px; }
+.gdc-lockup-compact { display: none; }
+.gdc-eyebrow { font-family: var(--font-mono); font-size: 11px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; color: var(--gdc-skyline); margin: 6px 0 8px; }
+.gdc .gdc-title { color: #fff; font-size: 1.7rem; font-weight: 800; line-height: 1.15; margin: 0 0 10px; }
+.gdc-text { color: #fff; margin: 0; line-height: 1.65; }
+.gdc-pass { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 16px; margin: 20px 0 0; padding: 16px 18px; border: 1px solid #fff; border-radius: 8px; }
+.gdc-pass-text { flex: 1 1 260px; margin: 0; color: #fff; font-weight: 600; line-height: 1.45; }
+.gdc .gdc-code { font-family: var(--font-mono); font-size: 1rem; font-weight: 600; letter-spacing: .06em; color: #fff; border: 2px dashed #fff; border-radius: 4px; padding: 6px 12px; user-select: all; }
+.gdc a.gdc-btn, .gdc a.gdc-btn:visited { display: inline-block; font-family: var(--font-display); font-weight: 700; color: var(--gdc-midnight); background: #fff; border: 2px solid #fff; border-radius: 4px; padding: 9px 18px; }
+.gdc a.gdc-btn:hover { background: var(--gdc-skyline); border-color: var(--gdc-skyline); color: var(--gdc-midnight); }
+.gdc-more { margin: 16px 0 0; }
+.gdc-more a, .gdc-more a:visited { color: #fff; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+.gdc-more a:hover { color: var(--gdc-skyline); }
+.gdc-ad { display: block; width: fit-content; max-width: 100%; margin: 18px auto 0; }
+.gdc-ad img { display: block; max-width: 100%; height: auto; }
+
+/* In posts: the logo and dates on a Midnight band, for GDC pass-related posts. */
+.block .gdc-band { display: flex; align-items: center; margin: 6px 0 18px; padding: 16px; border-radius: 8px; background: var(--gdc-midnight); }
+.block .gdc-band img { width: auto; }
+.block .gdc-band .gdc-lockup-full { height: 56px; }
+
+@media (max-width: 600px) {
+    /* The full lockup would drop the logo under 50px here, so show the logo alone (52px,
+       with its clearspace) and set the dates beneath it in the lockup's typeface. */
+    .gdc { padding: 0 16px; }
+    .gdc-panel { padding: 16px 20px 24px; }
+    .gdc-lockup { padding: 15px 15px 15px 0; }
+    .gdc-lockup .gdc-lockup-full, .block .gdc-band .gdc-lockup-full { display: none; }
+    .gdc-lockup-compact { display: flex; flex-direction: column; align-items: flex-start; gap: 15px; }
+    .block .gdc-band .gdc-lockup-compact { display: flex; padding: 0 15px 0 0; }
+    .gdc-lockup-compact img, .block .gdc-band .gdc-lockup-compact img { height: 52px; width: auto; }
+    .gdc-lockup-date { font-family: 'Figtree', var(--font-body); font-weight: 500; font-size: 15px; line-height: 1.35; letter-spacing: .02em; text-transform: uppercase; color: #fff; }
+    .gdc .gdc-title { font-size: 1.4rem; }
+    .gdc a.gdc-btn { width: 100%; text-align: center; }
+}
+
 /* ---- footer ---- */
 .footer {
     border-top: 4px solid transparent;

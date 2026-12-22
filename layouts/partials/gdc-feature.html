@@ -1,0 +1,40 @@
+{{/* GDC Festival of Gaming 2027 Community Partner block, driven by gdc_feature in the home page
+     front matter. The partnership needs the GDC logo and dates on the site through 4 March 2027
+     and a month of the official web ad, so the block hides itself after end_date.
+     Brand rules (Community Partner media kit): official white logo on Midnight, at least 50px tall
+     with clearspace; white or Skyline text on Midnight; the web ads shown as supplied. */}}
+{{ $home := site.GetPage "/" }}
+{{ with $home.Params.gdc_feature }}
+{{ if gt (time.AsTime .end_date) now }}
+<section class="gdc" id="gdc" aria-labelledby="gdc-title">
+    <div class="gdc-panel">
+        <div class="gdc-lockup">
+            <img class="gdc-lockup-full" src="{{ .lockup | relURL }}" alt="GDC Festival of Gaming, {{ .dates }}, {{ .location }}" width="455" height="64" />
+            <span class="gdc-lockup-compact">
+                <img src="{{ .logo | relURL }}" alt="GDC Festival of Gaming" width="196" height="52" />
+                <span class="gdc-lockup-date">{{ .dates }}<br />{{ .location }}</span>
+            </span>
+        </div>
+        {{ with .eyebrow }}<p class="gdc-eyebrow">{{ . }}</p>{{ end }}
+        <h2 class="gdc-title" id="gdc-title">{{ .title }}</h2>
+        {{ with .body }}<p class="gdc-text">{{ . | safeHTML }}</p>{{ end }}
+        {{ with .pass }}
+        <div class="gdc-pass">
+            <p class="gdc-pass-text">{{ .text }}</p>
+            <code class="gdc-code">{{ .code }}</code>
+            <a class="gdc-btn" href="{{ .url }}" target="_blank" rel="noopener noreferrer">{{ .button }}</a>
+        </div>
+        {{ end }}
+        {{ with .more_url }}<p class="gdc-more"><a href="{{ . }}">{{ $home.Params.gdc_feature.more_text }}</a></p>{{ end }}
+    </div>
+    {{ with .banner }}
+    <a class="gdc-ad" href="{{ .url }}" target="_blank" rel="noopener noreferrer">
+        <picture>
+            <source media="(max-width: 760px)" srcset="{{ .mobile | relURL }}" width="300" height="50" />
+            <img src="{{ .desktop | relURL }}" alt="{{ .alt }}" width="728" height="90" loading="lazy" />
+        </picture>
+    </a>
+    {{ end }}
+</section>
+{{ end }}
+{{ end }}
